@@ -1,0 +1,18 @@
+services:
+  app:
+    build:
+      context: .
+      target: runtime
+    ports:
+      - "8000:8000"
+    volumes:
+      - payments-data:/data
+
+  tests:
+    build:
+      context: .
+      target: test
+    profiles: ["tests"]
+
+volumes:
+  payments-data:

@@ -14,8 +14,9 @@ jobs:
         project:
           - 2026-11-cache-aside-fastapi-redis
           - 2026-11-concurrent-calls-asyncio-taskgroup
+          - 2026-12-duplicate-webhook-idempotent-consumer
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - name: Build and test
         working-directory: ${{ matrix.project }}
         run: docker compose run --rm --build tests

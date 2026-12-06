@@ -15,6 +15,7 @@ jobs:
           - 2026-11-cache-aside-fastapi-redis
           - 2026-11-concurrent-calls-asyncio-taskgroup
           - 2026-12-duplicate-webhook-idempotent-consumer
+          - 2026-12-keyset-pagination-fastapi-sqlalchemy
     steps:
       - uses: actions/checkout@v6
       - name: Build and test
